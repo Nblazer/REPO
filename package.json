@@ -1,0 +1,16 @@
+{
+  "name": "deepwokenbot-gank",
+  "version": "1.0.0",
+  "description": "Discord bot that DMs members of a role when someone types !gank",
+  "main": "index.js",
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.0",
+    "dotenv": "^16.0.0"
+  }
+}
